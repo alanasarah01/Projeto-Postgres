@@ -4,6 +4,12 @@ Este repositório contém uma apostila prática e comentada para aprender SQL do
 
 O foco não é decorar comandos — é **entender SQL como uma linguagem**, lendo queries quase como frases em português.
 
+## 🛠️ Stack utilizada
+
+- **Banco de dados:** PostgreSQL
+- **Interface gráfica:** DBeaver
+- **Linguagem:** SQL (compatível com pequenas adaptações em MySQL e SQL Server)
+
 ## ✨ O que você vai aprender
 
 - Estrutura da linguagem SQL (`SELECT`, `FROM`, `WHERE`)
@@ -55,9 +61,40 @@ Para usar as apostilas, comece criando as tabelas com o script `DDL_training_cus
 
 > 🔄 **Compatibilidade:** As apostilas foram escritas e testadas no **PostgreSQL**, mas a grande maioria dos comandos é compatível com outros bancos relacionais. Você pode rodar os exercícios no **MySQL** ou no **SQL Server** com pequenas adaptações pontuais (como funções de texto ou tipos de dados específicos de cada banco).
 
+## 📂 Fonte dos dados
+
+Os dados usados nos exercícios são fictícios, criados especificamente para fins didáticos:
+
+- `customers.csv` — dados de clientes para importar
+- `orders.csv` — dados de pedidos para importar
+
+Ambos são carregados no banco através do script `DDL_training_customers_orders.sql`, que cria as tabelas de treino antes da importação.
+
 ---
 
-## 🛠️ Instalação: PostgreSQL + DBeaver
+## 🏗️ Arquitetura
+
+A apostila segue uma arquitetura pedagógica progressiva, dividida em **6 módulos**. Cada módulo é composto por dois arquivos complementares:
+
+- `_ALUNO` — exercícios em aberto, para praticar
+- `_GABARITO` — respostas comentadas, para consulta após a tentativa
+
+O arquivo `operadores_sql.md` funciona como uma referência rápida, consultável a qualquer momento durante o estudo.
+
+---
+
+## 💡 Principais decisões
+
+- Separar exercício (`_ALUNO`) e resposta (`_GABARITO`) em arquivos distintos, para incentivar a tentativa antes da consulta
+- Priorizar PostgreSQL + DBeaver por serem gratuitos, multiplataforma e amplamente usados no mercado
+- Manter a sintaxe o mais próxima possível do padrão SQL, facilitando a adaptação para MySQL ou SQL Server
+- Progressão modular (do básico ao debugging) em vez de um único arquivo extenso, tornando o estudo mais gerenciável
+
+---
+
+## ▶️ Como rodar o projeto
+
+### 🛠️ Instalação: PostgreSQL + DBeaver
 
 Para usar a apostila você precisa de duas ferramentas:
 
@@ -174,7 +211,7 @@ A forma mais simples no Mac é usando o **Postgres.app**, um aplicativo nativo q
 
 ---
 
-## 📖 Como usar a apostila
+### 📖 Como usar a apostila
 
 1. Abra o **DBeaver** e certifique-se de que a conexão com o PostgreSQL está ativa
 2. Vá em **File → Open File** e abra o arquivo `apostila_sql.sql`  
@@ -196,7 +233,11 @@ A forma mais simples no Mac é usando o **Postgres.app**, um aplicativo nativo q
 
 ---
 
-## 🎯 Objetivo final
+## 📈 Resultados
+
+Ao concluir a apostila, espera-se que o(a) aluno(a) atinja os seguintes resultados:
+
+### 🎯 Objetivo final
 
 Ao terminar esta apostila, você será capaz de:
 
@@ -215,6 +256,12 @@ Ao terminar esta apostila, você será capaz de:
 - **Módulo 4:** SQL aplicado a Data Quality
 
 ---
+
+## 📚 Aprendizados
+
+Estruturar o conteúdo como uma apostila (e não apenas como scripts soltos) reforçou a importância de ensinar SQL como uma linguagem a ser lida e interpretada, não decorada. Organizar os módulos em pares `_ALUNO`/`_GABARITO` também mostrou como pequenas decisões de formato podem mudar a forma como alguém estuda — incentivando a tentativa antes de olhar a resposta.
+
+Próximas versões podem incluir exercícios com `GROUP BY`, `CASE WHEN` e SQL analítico, conforme já indicado em "Próximos passos sugeridos".
 
 ## 🤝 Contribuições
 
